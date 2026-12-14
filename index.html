@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kisan Parchi: farmer calculator, tractor bill and baki book</title>
+<meta name="description" content="Kisan Parchi is a free Android app for farmers and tractor owners: machine bill, crop bill, land unit converter, village interest and a who-owes-me book. Hindi, Telugu and English. No login. Works offline.">
+<link rel="canonical" href="https://pranaypr6.github.io/KisanParchi/">
+<link rel="icon" href="img/icon.png">
+<meta property="og:title" content="Kisan Parchi: farmer calculator">
+<meta property="og:description" content="Tractor bill, crop bill, land, interest and a baki book. Hindi, Telugu, English. No login. Works offline.">
+<meta property="og:image" content="https://pranaypr6.github.io/KisanParchi/img/banner.png">
+<style>
+:root{--paper:#FFF7E8;--soil:#2B2118;--soft:#6F6253;--leaf:#1B7A3E;--haldi:#F6B81C;--card:#fff;--alt:#F4E9D3}
+*{box-sizing:border-box}body{margin:0;font:18px/1.6 -apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;color:var(--soil);background:var(--paper)}
+a{color:var(--leaf)}.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;gap:12px;padding:18px 0}header img{width:44px;height:44px;border-radius:12px}
+header b{font-size:22px}nav{margin-left:auto;display:flex;gap:18px}nav a{color:var(--soil);text-decoration:none;font-weight:600;font-size:16px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:30px 0 60px}
+h1{font-size:52px;line-height:1.08;margin:0 0 14px}h1 span{color:var(--leaf)}.lang{color:var(--soft);font-size:20px;margin:0 0 18px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--soil);color:var(--paper);padding:14px 22px;border-radius:16px;font-weight:700;text-decoration:none;font-size:18px}
+.btn small{display:block;font-weight:500;font-size:13px;opacity:.8;line-height:1.2}.btn.soon{background:#8A7B66;cursor:default}
+.note{color:var(--soft);font-size:15px;margin-top:12px}
+.phone{width:100%;max-width:330px;border:12px solid var(--soil);border-radius:44px;overflow:hidden;box-shadow:0 30px 70px rgba(43,33,24,.28);margin:0 auto;display:block}
+h2{font-size:34px;margin:0 0 8px}.sub{color:var(--soft);margin:0 0 28px}section{padding:56px 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.f{background:var(--card);border-radius:22px;padding:22px;box-shadow:0 2px 10px rgba(43,33,24,.06)}
+.f i{display:inline-flex;width:46px;height:46px;border-radius:50%;align-items:center;justify-content:center;font-style:normal;font-size:24px;margin-bottom:10px;color:#fff}
+.f h3{margin:0 0 6px;font-size:21px}.f p{margin:0;color:var(--soft);font-size:16px}
+.shots{display:flex;gap:18px;overflow-x:auto;padding:6px 4px 20px;scroll-snap-type:x mandatory}.shots img{height:520px;border-radius:26px;border:8px solid var(--soil);scroll-snap-align:center;flex:none}
+.shots img.bill{border:0;border-radius:18px;height:auto;width:420px;align-self:center;box-shadow:0 14px 40px rgba(43,33,24,.22)}
+.band{background:var(--leaf);color:var(--paper)}.band h2{color:#fff}.band .sub{color:#DCF2E0}.band li{margin:8px 0}
+.about{max-width:720px}footer{padding:30px 0 50px;color:var(--soft);font-size:15px;border-top:1px solid #E3D6BD}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:10px}h1{font-size:38px}.grid{grid-template-columns:1fr}.shots img{height:420px}.shots img.bill{width:300px}nav{display:none}}
+</style></head><body>
+<div class="wrap">
+<header><img src="img/icon.png" alt="Kisan Parchi icon"><b>Kisan Parchi</b>
+<nav><a href="#features">Features</a><a href="#screens">Screens</a><a href="#about">About</a><a href="privacy.html">Privacy</a></nav></header>
+
+<div class="hero"><div>
+<h1>Tractor bill in ten seconds. <span>Know who has to pay.</span></h1>
+<p class="lang">किसान पर्ची · కిసాన్ పర్చీ</p>
+<p>A simple calculator and account book for farmers, tractor owners and harvester owners. Big keys, big answers, and every bill shows how the amount was made.</p>
+<!-- PLAY_LINK: when the app is live, replace this line with:
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.kisanparchi.app"><span><small>GET IT ON</small>Google Play</span></a> -->
+<span class="btn soon"><span><small>COMING SOON ON</small>Google Play</span></span>
+<p class="note">Free · Hindi, Telugu and English · No login · Works without internet</p>
+</div><img class="phone" src="img/home.jpg" alt="Kisan Parchi home screen with four tiles: machine bill, crop bill, land and interest"></div>
+</div>
+
+<section id="features"><div class="wrap">
+<h2>What it does</h2><p class="sub">Four jobs and one book. Nothing else to learn.</p>
+<div class="grid">
+<div class="f"><i style="background:#C8421F">🚜</i><h3>Machine bill</h3><p>Tractor, JCB, harvester, rotavator, thresher, trolley. Bill by hours, by clock time (night work past midnight is counted right), by land or by trips. Start a timer in the field and stop it when the work ends.</p></div>
+<div class="f"><i style="background:#1B7A3E">🌾</i><h3>Crop bill</h3><p>Bags × weight, plus loose kilos. Minus for bag weight and moisture. Rate per quintal, hamali per bag and commission.</p></div>
+<div class="f"><i style="background:#8A5A2B">📐</i><h3>Land converter</h3><p>Pick your state once and see only the units used there: acre, bigha, biswa, guntha, cent, kanal, marla, katha and more. Local sizes can be corrected.</p></div>
+<div class="f"><i style="background:#2A5DB0">%</i><h3>Interest, the village way</h3><p>₹2 per 100 per month, or % per year. Date to date. Simple or compound. Bank loan EMI too.</p></div>
+<div class="f"><i style="background:#2B2118">📒</i><h3>My Book</h3><p>Save any bill under a name with the money paid now. The home screen shows how much is still to come, and from whom. Add payments as they come.</p></div>
+<div class="f"><i style="background:#F6B81C;color:#2B2118">➤</i><h3>Send the parchi</h3><p>One button makes a clean bill picture and opens WhatsApp or any app you choose. The other person sees the full working.</p></div>
+</div></div></section>
+
+<section id="screens" style="padding-top:0"><div class="wrap">
+<h2>See it</h2><p class="sub">Swipe to see more.</p>
+<div class="shots">
+<img src="img/machine.jpg" alt="Machine bill: 5 hours 30 minutes at 1,100 rupees an hour is 6,050 rupees" loading="lazy">
+<img class="bill" src="img/parchi.jpg" alt="The bill picture that is sent to the customer" loading="lazy">
+<img src="img/person.jpg" alt="One person's account with bills, payments and balance" loading="lazy">
+<img src="img/crop.jpg" alt="Crop bill with bags, weight and rate" loading="lazy">
+<img src="img/land.jpg" alt="Land unit converter for Uttar Pradesh" loading="lazy">
+</div></div></section>
+
+<section class="band"><div class="wrap">
+<h2>Made to be simple and fair</h2><p class="sub">The things farmers asked other apps for.</p>
+<ul>
+<li>No login, no phone number, no OTP.</li>
+<li>No ad when the app opens. No ad while you are making a bill.</li>
+<li>Your book stays on your phone. One backup file keeps it safe when you change phones.</li>
+<li>Works fully without internet.</li>
+<li>The names shown in these pictures are examples, not real people.</li>
+</ul></div></section>
+
+<section id="about"><div class="wrap about">
+<h2>About</h2>
+<p>Kisan Parchi is made by an independent developer in India. It started from reading hundreds of reviews of farmer calculator apps: people wanted bills saved under a name, the working shown, time across midnight counted right, and fewer ads. This app is built around those requests.</p>
+<p>It is not connected to any government body, bank or mandi committee. Land units differ by district, so the app shows the size it uses and lets you change it. Interest and EMI figures are for your own working.</p>
+<p>Questions or a wrong unit in your area? Write to <a href="mailto:pranayburra66@gmail.com">pranayburra66@gmail.com</a>.</p>
+</div></section>
+
+<div class="wrap"><footer>© 2026 Kisan Parchi · <a href="privacy.html">Privacy policy</a></footer></div>
+</body></html>
