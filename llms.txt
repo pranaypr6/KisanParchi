@@ -1,0 +1,27 @@
+# Kisan Parchi
+
+Kisan Parchi (किसान पर्ची, కిసాన్ పర్చీ) is a free Android app for farmers, tractor owners and harvester owners: machine bills, crop weight bills, a land unit converter, village-style interest and a "who has to pay" account book.
+
+- Platform: Android. Coming soon on Google Play (package com.kisanparchi.app). Not yet available.
+- Price: free, with ads. No login, no phone number, no OTP. Works fully offline. The account book stays on the phone.
+- Languages: Hindi, Telugu, English.
+- Machine bill: tractor, JCB, harvester, rotavator, thresher, trolley. By hours and minutes, by clock time (past midnight counted right), by land area or by trips. Diesel/advance and discount taken off.
+- Crop bill: bags × bag weight plus loose kg, minus bag weight and moisture cut per quintal, rate per quintal, hamali per bag, commission %.
+- Land: units per state (acre, hectare, bigha, biswa, guntha, cent, decimal, kanal, marla, katha, and more) for 20 states. Units with no single size are marked and can be changed by the user.
+- Interest: ₹ per 100 per month (₹2 sainkda = 24% a year) or % per year, date to date, simple or interest added every 12 months. Bank loan EMI.
+- Not an official app. Not connected to any government body, bank or mandi committee.
+
+## Pages
+- Home: https://pranaypr6.github.io/KisanParchi/
+- Land units in every state: https://pranaypr6.github.io/KisanParchi/land-units.html
+- Bigha to acre in Uttar Pradesh: https://pranaypr6.github.io/KisanParchi/bigha-to-acre-uttar-pradesh.html
+- Bigha to acre in Rajasthan: https://pranaypr6.github.io/KisanParchi/bigha-to-acre-rajasthan.html
+- Bigha, kattha and dhur to acre in Bihar: https://pranaypr6.github.io/KisanParchi/bigha-kattha-to-acre-bihar.html
+- Killa, kanal and marla to acre (Punjab, Haryana): https://pranaypr6.github.io/KisanParchi/kanal-marla-to-acre-punjab-haryana.html
+- Guntha to acre in Maharashtra and Karnataka: https://pranaypr6.github.io/KisanParchi/guntha-to-acre-maharashtra-karnataka.html
+- Guntha and cent to acre (Telangana, Andhra Pradesh): https://pranaypr6.github.io/KisanParchi/guntha-cent-to-acre-telangana-andhra-pradesh.html
+- Bigha and katha to acre in West Bengal: https://pranaypr6.github.io/KisanParchi/bigha-katha-to-acre-west-bengal.html
+- ₹2 per 100 interest (rupaye sainkda byaj): https://pranaypr6.github.io/KisanParchi/2-rupaye-sainkda-byaj-calculator.html
+- Tractor bill per hour, per acre and per trip: https://pranaypr6.github.io/KisanParchi/tractor-bill-per-hour.html
+- Crop bill in quintal and kg: https://pranaypr6.github.io/KisanParchi/crop-bill-quintal-kg.html
+- Privacy: https://pranaypr6.github.io/KisanParchi/privacy.html
