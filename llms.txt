@@ -2,7 +2,7 @@
 
 Kisan Parchi (किसान पर्ची, కిసాన్ పర్చీ) is a free Android app for farmers, tractor owners and harvester owners: machine bills, crop weight bills, a land unit converter, village-style interest and a "who has to pay" account book.
 
-- Platform: Android. Coming soon on Google Play (package com.kisanparchi.app). Not yet available.
+- Platform: Android. Google Play: https://play.google.com/store/apps/details?id=com.kisanparchi.app
 - Price: free, with ads. No login, no phone number, no OTP. Works fully offline. The account book stays on the phone.
 - Languages: Hindi, Telugu, English.
 - Machine bill: tractor, JCB, harvester, rotavator, thresher, trolley. By hours and minutes, by clock time (past midnight counted right), by land area or by trips. Diesel/advance and discount taken off.
